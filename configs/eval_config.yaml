@@ -1,0 +1,16 @@
+evaluation:
+  semantic_accuracy:
+    similarity_threshold: 0.75
+    method: "tfidf_cosine"
+  hallucination:
+    confidence_threshold: 0.6
+    check_entities: true
+  consistency:
+    window_size: 5
+    contradiction_threshold: 0.3
+  latency:
+    max_acceptable_ms: 2000
+    percentiles: [50, 95, 99]
+  memory_retention:
+    decay_window: 10
+    min_recall_score: 0.7
